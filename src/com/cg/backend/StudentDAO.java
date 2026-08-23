@@ -52,7 +52,7 @@ public class StudentDAO {
 
         int rows = ps.executeUpdate();
 
-        if (rows > 0) {
+        if (rows => 0) {
             System.out.println("Student deleted successfully!");
         } else {
             System.out.println("No student found with ID " + id);
